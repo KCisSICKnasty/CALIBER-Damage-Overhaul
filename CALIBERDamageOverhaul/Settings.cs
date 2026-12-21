@@ -26,7 +26,7 @@ namespace CALIBERDamageOverhaul
     public class WeaponMods
     {
         [SettingName("Range Multiplier")]
-        [Tooltip("Range multipier for the weapon type.")]
+        [Tooltip("Range multiplier for the weapon type.")]
         public float RangeMult { get; set; } = 1f;
 
         [SettingName("Damage Multiplier")]
